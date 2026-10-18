@@ -29,6 +29,8 @@ out for". If something here does not match what you see, please open an issue.
 | Use two internet connections | [[Multi-WAN and Routing]] |
 | Update, back up, restore | [[Updates and Backups]] |
 | Log in over SSH, use the API or CLI | [Remote Access: SSH, API and CLI](Remote-Access-SSH-API-CLI) |
+| See devices, test a rule, capture packets, take snapshots | [Tools: Devices, Simulator, Capture](Tools-Devices-Simulator-Capture) |
+| Graph the box in Grafana | [Prometheus and Grafana](Prometheus-and-Grafana) |
 | Move from pfSense | [[Migrating from pfSense]] |
 | Something does not work | [[Troubleshooting]] |
 

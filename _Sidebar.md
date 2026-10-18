@@ -23,6 +23,8 @@
 **System**
 - [[Updates and Backups]]
 - [[Remote Access: SSH, API and CLI|Remote-Access-SSH-API-CLI]]
+- [[Prometheus and Grafana]]
+- [[Tools: Devices, Simulator, Capture|Tools-Devices-Simulator-Capture]]
 - [[Plugins]]
 - [[Migrating from pfSense]]
 - [[Troubleshooting]]
